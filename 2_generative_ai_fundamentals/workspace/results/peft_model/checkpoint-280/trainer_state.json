@@ -1,0 +1,51 @@
+{
+  "best_metric": 0.5769184231758118,
+  "best_model_checkpoint": "./results/peft_model/checkpoint-280",
+  "epoch": 2.0,
+  "eval_steps": 500,
+  "global_step": 280,
+  "is_hyper_param_search": false,
+  "is_local_process_zero": true,
+  "is_world_process_zero": true,
+  "log_history": [
+    {
+      "epoch": 0.71,
+      "learning_rate": 1.4285714285714287e-05,
+      "loss": 0.6937,
+      "step": 100
+    },
+    {
+      "epoch": 1.0,
+      "eval_accuracy": 0.8708520179372198,
+      "eval_loss": 0.6177699565887451,
+      "eval_runtime": 14.5358,
+      "eval_samples_per_second": 76.707,
+      "eval_steps_per_second": 2.408,
+      "step": 140
+    },
+    {
+      "epoch": 1.43,
+      "learning_rate": 6.349206349206349e-06,
+      "loss": 0.6111,
+      "step": 200
+    },
+    {
+      "epoch": 2.0,
+      "eval_accuracy": 0.8708520179372198,
+      "eval_loss": 0.5769184231758118,
+      "eval_runtime": 14.6472,
+      "eval_samples_per_second": 76.124,
+      "eval_steps_per_second": 2.39,
+      "step": 280
+    }
+  ],
+  "logging_steps": 100,
+  "max_steps": 280,
+  "num_input_tokens_seen": 0,
+  "num_train_epochs": 2,
+  "save_steps": 500,
+  "total_flos": 1175786692743168.0,
+  "train_batch_size": 32,
+  "trial_name": null,
+  "trial_params": null
+}

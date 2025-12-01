@@ -1,0 +1,22 @@
+For your reference, here are all the new terms we introduced in this lesson:
+
+Historical bias: An AI training dataset incorporating bias from a historical state in relation to the current state.
+Confirmation bias: An individual interpreting an AI model in a way that affirms their own opinions.
+Label bias: Inconsistencies and misrepresentation present in labeled data.
+Measurement bias: Poor measurements during data collection, both during development and deployment.
+Evaluation bias: How the ML model performs on benchmarks or test environments.
+Aggregation bias: Use of a single model for a single dataset, although multiple types of groups and cultural contexts need to be considered.
+Deployment bias: Systems are misused or misinterpreted in unintended ways during employment.
+Allocation harm: Opportunities being unfairly extended or withheld by an AI system.
+Quality-of-service harm: An AI system not performing equivalently amongst all users.
+Groups: Clusters of individuals that are exposed to harms and benefits.
+Protected attribute: An attribute that partitions a population into groups in types of benefits that are provided, like access to a special service or being granted a loan.
+Privileged group (of a protected attribute): A group that has historically been at a systematic advantage.
+Favorable label: A label tied to an event leading to benefits for certain recipients.
+Class imbalance: Class imbalance: Groups in a dataset that are over- or under-represented compared to others.
+Confusion matrix: A matrix showing false positives and negatives, and true positives and negatives, given the predictions of an ML model and the real/ground truth annotations.
+Stratification: Sorting people, data, etc., into groups.
+Statistical Parity: The difference in probability of favorable outcomes between privileged and underprivileged groups.
+Disparate Impact: The ratio of the proportion of the positive predictions for one group over the proportion of positive predictions for another group.
+Equal Opportunity or Equality of Opportunity: A model that has equal false negative rates between groups.
+Equality of Odds is satisfied when the true positive rate will be the same for each population, and the false positive rate will also be the same for each population across the privileged and unprivileged groups.
